@@ -13,12 +13,15 @@
   <project path="device/pantech/ef60" name="android_device_pantech_ef60" remote="kongjak-space" />
   <project path="device/pantech/ef63" name="device_pantech_ef63" remote="kongjak-space" />
   <project path="device/pantech/ef65" name="android_device_pantech_ef65" remote="kongjak-space" />
+  <project path="device/huawei/angler" name="android_device_huawei_angler" remote="kongjak-space" />
 
   <!-- Kernel -->
   <project path="kernel/pantech/msm8x74" name="kernel_pantech_msm8x74" remote="kongjak-space" />
+  <project path="kernel/huawei/angler" name="android_kernel_huawei_angler" remote="kongjak-space" />
 
   <!-- Vendor -->
   <project path="vendor/pantech" name="vendor_pantech" remote="kongjak-space" />
+  <project path="vendor/huawei" name="android_vendor_huawei" remote="kongjak-space" />
   <remove-project name="LineageOS-UL/android_vendor_lineage" path="vendor/lineage" />
   <project path="vendor/lineage" name="android_vendor_lineage" remote="kongjak-space" />
 
@@ -42,12 +45,19 @@
   <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="kongjak-space" />
   <remove-project name="LineageOS-UL/android_packages_modules_adb" path="packages/modules/adb" />
   <project path="packages/modules/adb" name="android_packages_modules_adb" remote="kongjak-space" />
+  <remove-project name="LineageOS/android_lineage-sdk" path="lineage-sdk" />
+  <project path="lineage-sdk" name="android_lineage-sdk" remote="kongjak-space" />
 
   <!-- Hardware -->
+  <remove-project name="LineageOS/android_hardware_nxp_nfc" path="hardware/nxp/nfc" />
+  <project path="hardware/nxp/nfc" name="android_hardware_nxp_nfc" groups="pdk" remote="kongjak-space" />
   <remove-project name="LineageOS-UL/android_hardware_qcom_display" path="hardware/qcom/display" />
   <project path="hardware/qcom/display" name="android_hardware_qcom_display" groups="pdk-qcom,qcom,qcom_display" remote="kongjak-space" />
+  <remove-project name="LineageOS/android_hardware_qcom_gps" path="hardware/qcom/gps" />
+  <project path="hardware/qcom/gps" name="android_hardware_qcom_gps" groups="qcom,pdk-qcom,qcom_gps" remote="kongjak-space" />
   <remove-project name="LineageOS-UL/android_hardware_qcom_media" path="hardware/qcom/media" />
   <project path="hardware/qcom/media" name="android_hardware_qcom_media" groups="qcom,pdk-qcom" remote="kongjak-space" />
+  <project path="hardware/qcom/msm8994" name="platform/hardware/qcom/msm8994" remote="aosp" revision="refs/heads/android12L-release" />
 
   <!-- Applications -->
   <remove-project name="LineageOS-UL/android_packages_apps_Nfc" path="packages/apps/Nfc" />
